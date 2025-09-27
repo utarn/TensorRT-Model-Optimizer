@@ -121,7 +121,7 @@ if [ $EXPORT_FORMAT != "tensorrt_llm" ]; then
     MODEL_FULL_NAME=${MODEL_NAME}_${QFORMAT_MODIFIED}${KV_CACHE_QUANT:+_kv_${KV_CACHE_QUANT}}_${EXPORT_FORMAT}
 fi
 
-SAVE_PATH=${ROOT_SAVE_PATH}/saved_models_${MODEL_FULL_NAME}
+SAVE_PATH=${ROOT_SAVE_PATH}/output/saved_models_${MODEL_FULL_NAME}
 
 MODEL_CONFIG=${SAVE_PATH}/config.json
 
