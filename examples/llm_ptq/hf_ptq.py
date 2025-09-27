@@ -124,7 +124,7 @@ def auto_quantize(
         num_calib_steps=len(calib_dataloader),
         num_score_steps=len(calib_dataloader),
         verbose=True,
-        disabled_layers=["*lm_head*"],
+        disabled_layers=["*lm_head*", "model.layers.*.input_layernorm", "model.layers.*.mlp.gate", "model.layers.*.post_attention_layernorm"],
     )
 
     # We need to explicitly calibrate for kv cache quantization
